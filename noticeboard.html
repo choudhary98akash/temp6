@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noticeboard — Mohalla</title>
+  <meta name="description" content="The Mohalla noticeboard: lost and found, lend and borrow, civic alerts, recommendations and neighbourly notes from six lanes in Kothrud, Pune.">
+  <meta name="theme-color" content="#F6F1E7">
+  <meta property="og:title" content="Noticeboard — Mohalla">
+  <meta property="og:description" content="The lane's noticeboard: lost and found, lend and borrow, civic alerts and neighbourly notes.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&h=630&q=80">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html" aria-label="Mohalla home">
+        <span class="wordmark">M<span class="o">O</span>HALLA</span>
+        <span class="brand-tag">Kothrud, Pune · since 2019</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="noticeboard.html" class="active" aria-current="page">Noticeboard</a>
+        <a href="events.html">Events</a>
+        <a href="help.html">Help Exchange</a>
+        <a href="directory.html">Directory</a>
+        <a href="about.html">About</a>
+        <a href="join.html" class="nav-join">Join your lane</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">The lane’s noticeboard</p>
+        <h1>Everything happening on the street, in one place.</h1>
+        <p class="lead">Lost a key, lending a ladder, warning about a water cut, or just sharing extra guavas — this is where the lane talks to itself.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-open-modal="note">Post a note</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Browse the board</p>
+          <h2>Pick a lane, pick a mood.</h2>
+          <p>Filter by the kind of note you’re looking for. Every note comes from a real neighbour and a real lane.</p>
+        </div>
+
+        <div class="filters" data-filter-bar aria-label="Filter notes by category">
+          <button class="filter-chip active" data-filter="all" aria-pressed="true">All notes</button>
+          <button class="filter-chip" data-filter="lost" aria-pressed="false">Lost &amp; Found</button>
+          <button class="filter-chip" data-filter="lend" aria-pressed="false">Lend &amp; Borrow</button>
+          <button class="filter-chip" data-filter="civic" aria-pressed="false">Civic Alerts</button>
+          <button class="filter-chip" data-filter="rec" aria-pressed="false">Recommendations</button>
+          <button class="filter-chip" data-filter="just" aria-pressed="false">Just Because</button>
+        </div>
+
+        <div class="board" aria-live="polite">
+          <article class="note-card featured reveal" data-category="lost" style="--rot:-0.6deg">
+            <span class="pin" aria-hidden="true"></span>
+            <div class="featured-label">Pinned note</div>
+            <div class="note-top">
+              <span class="stamp stamp-red">Lost &amp; Found</span>
+              <span class="lane-tag">Lane 5</span>
+            </div>
+            <p class="note-body-lg">Mochi the beagle — found near Gate 2, returned in 40 minutes. Good boy, great neighbours.</p>
+            <p class="note-body">He slipped out during the evening walk. Three people spotted the note, one called, and Mochi was home before dinner. This lane is fast.</p>
+            <div class="note-meta">
+              <span>Posted by Asha</span>
+              <span>2 days ago</span>
+              <span>Reunited</span>
+            </div>
+          </article>
+
+          <article class="note-card reveal" data-category="civic" style="--rot:1.2deg">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="note-top">
+              <span class="stamp stamp-gold">Civic Alert</span>
+              <span class="lane-tag">Lane 4</span>
+            </div>
+            <p class="note-body"><strong>Water cut, 10am–2pm today.</strong> Tanker arranged near the gate. Bring your own buckets and a bit of patience.</p>
+            <div class="note-meta"><span>Posted by Imran</span><span>3 hours ago</span></div>
+          </article>
+
+          <article class="note-card reveal" data-category="lend" style="--rot:-1.4deg">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="note-top">
+              <span class="stamp stamp-blue">Lend &amp; Borrow</span>
+              <span class="lane-tag">Lane 2</span>
+            </div>
+            <p class="note-body">Borrowed: one drill. Returned: one drill and two samosas. Would borrow again.</p>
+            <div class="note-meta"><span>Posted by Rohan</span><span>Yesterday</span></div>
+          </article>
+
+          <article class="note-card reveal" data-category="rec" style="--rot:0.8deg">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="note-top">
+              <span class="stamp stamp-green">Recommendation</span>
+              <span class="lane-tag">Lane 1</span>
+            </div>
+            <p class="note-body"><strong>Mr. Kulkarni the electrician</strong> — fixed a tricky fan wiring in 20 minutes, fair price, showed up on time. Saved his number.</p>
+            <div class="note-meta"><span>Posted by Priya</span><span>2 days ago</span></div>
+          </article>
+
+          <article class="note-card reveal" data-category="just" style="--rot:-0.8deg">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="note-top">
+              <span class="stamp cat-just">Just Because</span>
+              <span class="lane-tag">Lane 6</span>
+            </div>
+            <p class="note-body">Extra guavas hanging on the gate. Please take some before the squirrels file a complaint.</p>
+            <div class="note-meta"><span>Posted by Sunita</span><span>Today</span></div>
+          </article>
+
+          <article class="note-card reveal" data-category="lend" style="--rot:1.6deg">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="note-top">
+              <span class="stamp stamp-blue">Lend &amp; Borrow</span>
+              <span class="lane-tag">Lane 3</span>
+            </div>
+            <p class="note-body"><strong>Need a ladder for 2 hours</strong> this Saturday. Just changing a tube light, promise to return with gratitude.</p>
+            <div class="note-meta"><span>Posted by Farhan</span><span>5 hours ago</span></div>
+          </article>
+
+          <article class="note-card reveal" data-category="lost" style="--rot:-1.8deg">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="note-top">
+              <span class="stamp stamp-red">Lost &amp; Found</span>
+              <span class="lane-tag">Lane 2</span>
+            </div>
+            <p class="note-body">Found: a small blue house key near the chai stall. Left it with the guard at Gate B.</p>
+            <div class="note-meta"><span>Posted by Nikhil</span><span>1 day ago</span></div>
+          </article>
+
+          <article class="note-card reveal" data-category="civic" style="--rot:0.5deg">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="note-top">
+              <span class="stamp stamp-gold">Civic Alert</span>
+              <span class="lane-tag">Lane 1</span>
+            </div>
+            <p class="note-body">Streetlight near the peepal tree is out again. Reported to PMC (ref #4412). If you have a contact, add it here.</p>
+            <div class="note-meta"><span>Posted by Meera</span><span>3 days ago</span></div>
+          </article>
+
+          <article class="note-card reveal" data-category="rec" style="--rot:-1deg">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="note-top">
+              <span class="stamp stamp-green">Recommendation</span>
+              <span class="lane-tag">Lane 4</span>
+            </div>
+            <p class="note-body"><strong>Sharda Tai’s tiffin</strong> — simple, hot, on time. She’s been feeding half of Lane 4 for years. Ask for the Sunday puri bhaji.</p>
+            <div class="note-meta"><span>Posted by Dev</span><span>4 days ago</span></div>
+          </article>
+
+          <article class="note-card reveal" data-category="just" style="--rot:1.3deg">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="note-top">
+              <span class="stamp cat-just">Just Because</span>
+              <span class="lane-tag">Lane 3</span>
+            </div>
+            <p class="note-body">Saw the most dramatic sunset from the terrace today. No action needed. Just wanted the lane to know.</p>
+            <div class="note-meta"><span>Posted by Leena</span><span>Last evening</span></div>
+          </article>
+        </div>
+
+        <p class="note-empty" role="status">No notes in this category yet. Be the first to pin one.</p>
+      </div>
+    </section>
+
+    <section class="section paper-warm">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How posting works</p>
+          <h2>A note, a name, a lane. That’s it.</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal" style="--delay:0ms">
+            <span class="step-num">01</span>
+            <h3>Write your note</h3>
+            <p>Say what you need, found, or want to share. Keep it short and kind.</p>
+          </div>
+          <div class="step reveal" style="--delay:80ms">
+            <span class="step-num">02</span>
+            <h3>Add your lane</h3>
+            <p>Your first name and lane number go on the note, so neighbours know it’s real.</p>
+          </div>
+          <div class="step reveal" style="--delay:160ms">
+            <span class="step-num">03</span>
+            <h3>The lane sees it</h3>
+            <p>Your note goes up on the board. Neighbours reply, help, or just smile.</p>
+          </div>
+        </div>
+        <p class="mt-32"><button class="btn btn-primary" data-open-modal="note">Post a note</button></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="wordmark">M<span class="o">O</span>HALLA</div>
+          <p class="tagline">The noticeboard, lending shelf and helping hand for six lanes in Kothrud, Pune.</p>
+          <p class="footer-meta">Kothrud, Pune<br>Made by neighbours, for neighbours.<br>Since 2019</p>
+        </div>
+        <div class="footer-col">
+          <h3>The board</h3>
+          <ul>
+            <li><a href="noticeboard.html">Noticeboard</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="help.html">Help Exchange</a></li>
+            <li><a href="directory.html">Local Directory</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>The collective</h3>
+          <ul>
+            <li><a href="about.html">About Mohalla</a></li>
+            <li><a href="about.html#captains">Lane captains</a></li>
+            <li><a href="about.html#governance">Governance</a></li>
+            <li><a href="about.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Say hello</h3>
+          <ul>
+            <li><a href="join.html">Join your lane</a></li>
+            <li><a href="join.html#volunteer">Volunteer</a></li>
+            <li><a href="mailto:hello@mohalla.collective">hello@mohalla.collective</a></li>
+            <li><a href="join.html#chai">Sunday chai meetup</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Mohalla Collective. A design demo — fictional community, no real data collected. <a href="about.html#demo">About this demo</a>.</p>
+        <p>Made with care for the lane.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="demo-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+      <p class="eyebrow">Demo form</p>
+      <h2 id="modal-title">Post a note</h2>
+      <p class="form-intro" id="modal-intro">Share a note with the lane. This is a demo — nothing is sent or stored.</p>
+      <form data-demo-form>
+        <input type="hidden" name="kind" value="note">
+        <div class="form-grid">
+          <div class="field">
+            <label for="m-name">Your name</label>
+            <input id="m-name" name="name" type="text" autocomplete="name" placeholder="Asha" required>
+          </div>
+          <div class="field">
+            <label for="m-lane">Lane</label>
+            <select id="m-lane" name="lane">
+              <option>Lane 1</option><option>Lane 2</option><option>Lane 3</option>
+              <option>Lane 4</option><option>Lane 5</option><option>Lane 6</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="m-msg">Your note</label>
+            <textarea id="m-msg" name="message" placeholder="What would you like to share?" required></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Pin it to the board (demo)</button>
+          <span class="form-note">No data is collected. This is a design demo.</span>
+        </div>
+      </form>
+      <div class="form-success" role="status" aria-live="polite">
+        <strong>Pinned (in spirit)!</strong> This is a demo, so your note wasn’t saved — but on a real Mohalla board, your neighbours would see it now.
+      </div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

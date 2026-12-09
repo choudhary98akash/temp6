@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join — Mohalla</title>
+  <meta name="description" content="Join Mohalla, the neighbourhood collective for six lanes in Kothrud, Pune. Free to join, run by neighbours.">
+  <meta name="theme-color" content="#F6F1E7">
+  <meta property="og:title" content="Join — Mohalla">
+  <meta property="og:description" content="Join the neighbourhood collective for six lanes in Kothrud, Pune. Free, friendly, and run by neighbours.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&h=630&q=80">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html" aria-label="Mohalla home">
+        <span class="wordmark">M<span class="o">O</span>HALLA</span>
+        <span class="brand-tag">Kothrud, Pune · since 2019</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="noticeboard.html">Noticeboard</a>
+        <a href="events.html">Events</a>
+        <a href="help.html">Help Exchange</a>
+        <a href="directory.html">Directory</a>
+        <a href="about.html">About</a>
+        <a href="join.html" class="nav-join active" aria-current="page">Join your lane</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">Join the lane</p>
+        <h1>Pull up a chair. You’re already one of us.</h1>
+        <p class="lead">Joining Mohalla is free, friendly, and takes a minute. Bring your name, your lane, and whatever you’re happy to share.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container join-layout">
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">What you get</p>
+            <h2>A street that looks out for you.</h2>
+            <p>No app to learn, no feed to scroll. Just a real neighbourhood, a little more connected.</p>
+          </div>
+          <ul class="perks">
+            <li><strong>The board</strong> — post notes, find lost things, and hear what’s happening on your lane.</li>
+            <li><strong>The lending shelf</strong> — borrow a drill, a ladder, or a folding chair instead of buying one.</li>
+            <li><strong>The calendar</strong> — small gatherings, morning walks, and cleanups you can actually show up to.</li>
+            <li><strong>The directory</strong> — a neighbour’s little black book of trusted local help.</li>
+          </ul>
+          <div class="editorial-note" style="margin-top:28px;">
+            <strong>Free, always.</strong> No ads, no paid listings, no data selling. A small annual chai-fund keeps the chai hot at meetings.
+          </div>
+        </div>
+
+        <div class="form-card reveal">
+          <p class="eyebrow">Membership form</p>
+          <h2>Join your lane</h2>
+          <p class="form-intro">Tell us a little about yourself. This is a demo — the form doesn’t submit and no data is stored.</p>
+          <form data-demo-form>
+            <div class="form-grid">
+              <div class="field"><label for="j-name">Your name</label><input id="j-name" name="name" type="text" autocomplete="name" placeholder="Your first name" required></div>
+              <div class="field"><label for="j-lane">Your lane</label><select id="j-lane" name="lane"><option value="">Choose your lane</option><option>Lane 1</option><option>Lane 2</option><option>Lane 3</option><option>Lane 4</option><option>Lane 5</option><option>Lane 6</option></select></div>
+              <div class="field"><label for="j-contact">Email or phone</label><input id="j-contact" name="contact" type="text" autocomplete="email" placeholder="How should we say hello?" required><span class="hint">We’ll only use this for neighbourhood updates.</span></div>
+              <div class="field"><label for="j-time">How long have you lived here?</label><select id="j-time" name="time"><option>Just moved in</option><option>Less than a year</option><option>1–5 years</option><option>5+ years</option><option>A lifetime</option></select></div>
+              <div class="field full"><label for="j-offer">What can you offer the lane? <span style="font-weight:400;color:#777;">(optional)</span></label><textarea id="j-offer" name="offer" placeholder="A skill, a tool to lend, time for a cleanup, or just a friendly hello."></textarea></div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Join the lane (demo)</button>
+              <span class="form-note">Demo only. No data is collected or stored.</span>
+            </div>
+          </form>
+          <div class="form-success" role="status" aria-live="polite">
+            <strong>Welcome to the lane (in spirit)!</strong> This is a demo, so your details weren’t saved — but we’re glad you’d want to join.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section paper-warm">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The code of conduct</p>
+          <h2>Four simple rules, written like a neighbour.</h2>
+          <p>Nothing legalistic. Just the stuff that keeps a street kind.</p>
+        </div>
+        <div class="rules">
+          <div class="rule reveal" style="--delay:0ms"><span class="rule-num">1.</span><h3>Be a real neighbour</h3><p>Use your real name and lane. Trust starts with knowing who’s talking.</p></div>
+          <div class="rule reveal" style="--delay:60ms"><span class="rule-num">2.</span><h3>Be kind, even when it’s tricky</h3><p>Disagree like you’ll bump into each other at the chai stall tomorrow. Because you will.</p></div>
+          <div class="rule reveal" style="--delay:120ms"><span class="rule-num">3.</span><h3>Keep it useful and local</h3><p>Post things that help the lane. No spam, no ads, no politics-as-a-sport.</p></div>
+          <div class="rule reveal" style="--delay:180ms"><span class="rule-num">4.</span><h3>Look out for each other</h3><p>Check in on the quiet ones. Offer before you’re asked. That’s the whole thing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="volunteer">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Lend a hand</p>
+          <h2>Small roles, big difference.</h2>
+          <p>An hour here and there is plenty. Pick what fits you.</p>
+        </div>
+        <div class="roles-grid">
+          <div class="role-card reveal" style="--delay:0ms"><h3>Lane captain</h3><p>Be the friendly point of contact for your lane. Listen, nudge, connect people.</p></div>
+          <div class="role-card reveal" style="--delay:60ms"><h3>Note moderator</h3><p>Keep the board clear and kind. Help new posts find the right place.</p></div>
+          <div class="role-card reveal" style="--delay:120ms"><h3>Event host</h3><p>Plan a walk, a swap, or a cleanup. You bring the idea, the lane brings the people.</p></div>
+          <div class="role-card reveal" style="--delay:180ms"><h3>Directory keeper</h3><p>Keep the little black book honest and up to date. Good names deserve to be known.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight paper-warm" id="chai">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Come say hello</p>
+          <h2>Prefer a face to a form?</h2>
+          <p>So do we. Drop by, no appointment needed.</p>
+        </div>
+        <div class="contact-block reveal">
+          <div class="contact-item"><span class="label">Write to us</span><p><a href="mailto:hello@mohalla.collective">hello@mohalla.collective</a></p></div>
+          <div class="contact-item"><span class="label">Sunday chai meetup</span><p>Every first Sunday, 5:00 pm<br>Lane 1 common area, Kothrud</p></div>
+          <div class="contact-item"><span class="label">Just show up</span><p>Bring a neighbour, bring a question, or just bring yourself.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="wordmark">M<span class="o">O</span>HALLA</div>
+          <p class="tagline">The noticeboard, lending shelf and helping hand for six lanes in Kothrud, Pune.</p>
+          <p class="footer-meta">Kothrud, Pune<br>Made by neighbours, for neighbours.<br>Since 2019</p>
+        </div>
+        <div class="footer-col"><h3>The board</h3><ul><li><a href="noticeboard.html">Noticeboard</a></li><li><a href="events.html">Events</a></li><li><a href="help.html">Help Exchange</a></li><li><a href="directory.html">Local Directory</a></li></ul></div>
+        <div class="footer-col"><h3>The collective</h3><ul><li><a href="about.html">About Mohalla</a></li><li><a href="about.html#captains">Lane captains</a></li><li><a href="about.html#governance">Governance</a></li><li><a href="about.html#faq">FAQ</a></li></ul></div>
+        <div class="footer-col"><h3>Say hello</h3><ul><li><a href="join.html">Join your lane</a></li><li><a href="join.html#volunteer">Volunteer</a></li><li><a href="mailto:hello@mohalla.collective">hello@mohalla.collective</a></li><li><a href="join.html#chai">Sunday chai meetup</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Mohalla Collective. A design demo — fictional community, no real data collected. <a href="about.html#demo">About this demo</a>.</p>
+        <p>Made with care for the lane.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="modal" id="demo-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+      <p class="eyebrow">Demo form</p>
+      <h2 id="modal-title">Post a note</h2>
+      <p class="form-intro" id="modal-intro">Share a note with the lane. This is a demo — nothing is sent or stored.</p>
+      <form data-demo-form>
+        <input type="hidden" name="kind" value="note">
+        <div class="form-grid">
+          <div class="field"><label for="m-name">Your name</label><input id="m-name" name="name" type="text" autocomplete="name" placeholder="Asha" required></div>
+          <div class="field"><label for="m-lane">Lane</label><select id="m-lane" name="lane"><option>Lane 1</option><option>Lane 2</option><option>Lane 3</option><option>Lane 4</option><option>Lane 5</option><option>Lane 6</option></select></div>
+          <div class="field full"><label for="m-msg">Your note</label><textarea id="m-msg" name="message" placeholder="What would you like to share?" required></textarea></div>
+        </div>
+        <div class="form-actions"><button type="submit" class="btn btn-primary">Pin it to the board (demo)</button><span class="form-note">No data is collected. This is a design demo.</span></div>
+      </form>
+      <div class="form-success" role="status" aria-live="polite"><strong>Pinned (in spirit)!</strong> This is a demo, so your note wasn’t saved — but on a real Mohalla board, your neighbours would see it now.</div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

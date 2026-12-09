@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help Exchange — Mohalla</title>
+  <meta name="description" content="Ask for help or offer a hand on your lane. A neighbour-to-neighbour exchange in Kothrud, Pune — no money, just goodwill.">
+  <meta name="theme-color" content="#F6F1E7">
+  <meta property="og:title" content="Help Exchange — Mohalla">
+  <meta property="og:description" content="Ask for help or offer a hand on your lane. No money, just goodwill.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&h=630&q=80">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html" aria-label="Mohalla home">
+        <span class="wordmark">M<span class="o">O</span>HALLA</span>
+        <span class="brand-tag">Kothrud, Pune · since 2019</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="noticeboard.html">Noticeboard</a>
+        <a href="events.html">Events</a>
+        <a href="help.html" class="active" aria-current="page">Help Exchange</a>
+        <a href="directory.html">Directory</a>
+        <a href="about.html">About</a>
+        <a href="join.html" class="nav-join">Join your lane</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">Help exchange</p>
+        <h1>Asking for help is a neighbourhood skill.</h1>
+        <p class="lead">Need a ladder for ten minutes? Can teach maths on weekends? The help exchange is where neighbours lend time, tools and know-how — no money, just goodwill.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-open-modal="need">Post a need</button>
+          <button class="btn btn-outline" data-open-modal="offer">Offer a hand</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="exchange-grid">
+          <div class="exchange-col">
+            <h2>Needs <span class="col-badge">From the lane</span></h2>
+            <article class="help-card need reveal" style="--delay:0ms">
+              <span class="help-type">Need</span>
+              <h3>A ladder for 2 hours</h3>
+              <p>Just changing a tube light on the balcony. Happy to return the favour.</p>
+              <div class="note-meta"><span>Farhan, Lane 3</span><span>This week</span></div>
+            </article>
+            <article class="help-card need reveal" style="--delay:60ms">
+              <span class="help-type">Need</span>
+              <h3>Someone to water plants</h3>
+              <p>We’re away Dec 20–24. Five pots on the balcony, very low drama.</p>
+              <div class="note-meta"><span>The Joshis, Lane 1</span><span>Next week</span></div>
+            </article>
+            <article class="help-card need reveal" style="--delay:120ms">
+              <span class="help-type">Need</span>
+              <h3>Help reading a hospital form</h3>
+              <p>It’s in English and a bit confusing. 15 minutes and a cup of chai.</p>
+              <div class="note-meta"><span>Mr. Patil, Lane 6</span><span>Any evening</span></div>
+            </article>
+            <article class="help-card need reveal" style="--delay:180ms">
+              <span class="help-type">Need</span>
+              <h3>A ride to the clinic</h3>
+              <p>Monday morning appointment, 9am. Can share fuel cost, of course.</p>
+              <div class="note-meta"><span>Savita, Lane 2</span><span>Monday</span></div>
+            </article>
+          </div>
+
+          <div class="exchange-col">
+            <h2>Offers <span class="col-badge">From the lane</span></h2>
+            <article class="help-card offer reveal" style="--delay:0ms">
+              <span class="help-type">Offer</span>
+              <h3>Can teach Class 10 maths</h3>
+              <p>Weekends, one hour. Patient, have done this before for two neighbours.</p>
+              <div class="note-meta"><span>Leena, Lane 3</span><span>Weekends</span></div>
+            </article>
+            <article class="help-card offer reveal" style="--delay:60ms">
+              <span class="help-type">Offer</span>
+              <h3>Tool kit to borrow</h3>
+              <p>Screwdrivers, spanner set, drill. Take what you need, return when done.</p>
+              <div class="note-meta"><span>Rohan, Lane 2</span><span>Usually home after 6</span></div>
+            </article>
+            <article class="help-card offer reveal" style="--delay:120ms">
+              <span class="help-type">Offer</span>
+              <h3>Can help with phone setup</h3>
+              <p>New phone, UPI, WhatsApp, backups — happy to sit and sort it out.</p>
+              <div class="note-meta"><span>Dev, Lane 4</span><span>Evenings</span></div>
+            </article>
+            <article class="help-card offer reveal" style="--delay:180ms">
+              <span class="help-type">Offer</span>
+              <h3>Extra folding chairs (8)</h3>
+              <p>For a small gathering or a pooja. Pick up from Lane 5.</p>
+              <div class="note-meta"><span>Asha, Lane 5</span><span>Anytime</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section paper-warm">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>Ask. Match. Return the favour.</h2>
+          <p>No money changes hands. It’s a time-bank in spirit — you give what you can, when you can.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal" style="--delay:0ms">
+            <span class="step-num">01</span>
+            <h3>Ask</h3>
+            <p>Post what you need, with your name and lane. Small asks are welcome.</p>
+          </div>
+          <div class="step reveal" style="--delay:80ms">
+            <span class="step-num">02</span>
+            <h3>Match</h3>
+            <p>A neighbour nearby sees it and reaches out. You sort the details between you.</p>
+          </div>
+          <div class="step reveal" style="--delay:160ms">
+            <span class="step-num">03</span>
+            <h3>Return the favour</h3>
+            <p>Not to the same person, not right away. Just pay the lane back when you can.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" style="align-items:start;gap:48px;">
+          <div>
+            <div class="section-head">
+              <p class="eyebrow">The trust rules</p>
+              <h2>Friendly, but clear.</h2>
+              <p>A good exchange runs on trust. These few ground rules keep it that way.</p>
+            </div>
+            <div class="rules">
+              <div class="rule reveal" style="--delay:0ms">
+                <span class="rule-num">1.</span>
+                <h3>Real names, real lanes</h3>
+                <p>Every post carries a first name and lane number. Neighbours help neighbours, not strangers.</p>
+              </div>
+              <div class="rule reveal" style="--delay:60ms">
+                <span class="rule-num">2.</span>
+                <h3>No cash deals</h3>
+                <p>This is a favour exchange, not a marketplace. If money is involved, it doesn’t belong here.</p>
+              </div>
+              <div class="rule reveal" style="--delay:120ms">
+                <span class="rule-num">3.</span>
+                <h3>Return what you borrow</h3>
+                <p>On time, in the same shape. A little thank-you goes a long way (samosas optional).</p>
+              </div>
+              <div class="rule reveal" style="--delay:180ms">
+                <span class="rule-num">4.</span>
+                <h3>Speak up if something’s off</h3>
+                <p>Tell a lane captain. We’d rather fix a small problem than ignore a big one.</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="section-head">
+              <p class="eyebrow">Good to know</p>
+              <h2>A few common questions.</h2>
+            </div>
+            <div class="faq-list">
+              <details>
+                <summary>Is it free?</summary>
+                <div class="faq-a">Yes. The help exchange is free to use. No fees, no tips, no hidden costs. Just neighbours helping neighbours.</div>
+              </details>
+              <details>
+                <summary>What if something breaks?</summary>
+                <div class="faq-a">Be honest and talk to each other first — most things are solved with a conversation. If you need a hand, a lane captain can help mediate.</div>
+              </details>
+              <details>
+                <summary>Can I offer a paid service?</summary>
+                <div class="faq-a">No. The exchange is for favours, not business. If you’re a local service people trust, you belong in the <a href="directory.html">neighbour directory</a> instead.</div>
+              </details>
+              <details>
+                <summary>Do I have to return the favour to the same person?</summary>
+                <div class="faq-a">Not at all. Think of it as paying the lane back. Help someone else when the moment comes.</div>
+              </details>
+            </div>
+            <p class="mt-32"><button class="btn btn-primary" data-open-modal="need">Post a need</button></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="wordmark">M<span class="o">O</span>HALLA</div>
+          <p class="tagline">The noticeboard, lending shelf and helping hand for six lanes in Kothrud, Pune.</p>
+          <p class="footer-meta">Kothrud, Pune<br>Made by neighbours, for neighbours.<br>Since 2019</p>
+        </div>
+        <div class="footer-col"><h3>The board</h3><ul><li><a href="noticeboard.html">Noticeboard</a></li><li><a href="events.html">Events</a></li><li><a href="help.html">Help Exchange</a></li><li><a href="directory.html">Local Directory</a></li></ul></div>
+        <div class="footer-col"><h3>The collective</h3><ul><li><a href="about.html">About Mohalla</a></li><li><a href="about.html#captains">Lane captains</a></li><li><a href="about.html#governance">Governance</a></li><li><a href="about.html#faq">FAQ</a></li></ul></div>
+        <div class="footer-col"><h3>Say hello</h3><ul><li><a href="join.html">Join your lane</a></li><li><a href="join.html#volunteer">Volunteer</a></li><li><a href="mailto:hello@mohalla.collective">hello@mohalla.collective</a></li><li><a href="join.html#chai">Sunday chai meetup</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Mohalla Collective. A design demo — fictional community, no real data collected. <a href="about.html#demo">About this demo</a>.</p>
+        <p>Made with care for the lane.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="modal" id="demo-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+      <p class="eyebrow">Demo form</p>
+      <h2 id="modal-title">Post a note</h2>
+      <p class="form-intro" id="modal-intro">Share a note with the lane. This is a demo — nothing is sent or stored.</p>
+      <form data-demo-form>
+        <input type="hidden" name="kind" value="note">
+        <div class="form-grid">
+          <div class="field"><label for="m-name">Your name</label><input id="m-name" name="name" type="text" autocomplete="name" placeholder="Asha" required></div>
+          <div class="field"><label for="m-lane">Lane</label><select id="m-lane" name="lane"><option>Lane 1</option><option>Lane 2</option><option>Lane 3</option><option>Lane 4</option><option>Lane 5</option><option>Lane 6</option></select></div>
+          <div class="field full"><label for="m-msg">Your note</label><textarea id="m-msg" name="message" placeholder="What would you like to share?" required></textarea></div>
+        </div>
+        <div class="form-actions"><button type="submit" class="btn btn-primary">Pin it to the board (demo)</button><span class="form-note">No data is collected. This is a design demo.</span></div>
+      </form>
+      <div class="form-success" role="status" aria-live="polite"><strong>Pinned (in spirit)!</strong> This is a demo, so your note wasn’t saved — but on a real Mohalla board, your neighbours would see it now.</div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

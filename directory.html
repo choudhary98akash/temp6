@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Directory — Mohalla</title>
+  <meta name="description" content="A neighbour's little black book of trusted shops and services in Kothrud, Pune. Endorsed by residents, not paid listings.">
+  <meta name="theme-color" content="#F6F1E7">
+  <meta property="og:title" content="Local Directory — Mohalla">
+  <meta property="og:description" content="Trusted shops and services recommended by neighbours in Kothrud, Pune.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&h=630&q=80">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html" aria-label="Mohalla home">
+        <span class="wordmark">M<span class="o">O</span>HALLA</span>
+        <span class="brand-tag">Kothrud, Pune · since 2019</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="noticeboard.html">Noticeboard</a>
+        <a href="events.html">Events</a>
+        <a href="help.html">Help Exchange</a>
+        <a href="directory.html" class="active" aria-current="page">Directory</a>
+        <a href="about.html">About</a>
+        <a href="join.html" class="nav-join">Join your lane</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">The neighbour directory</p>
+        <h1>A little black book, kept by the lane.</h1>
+        <p class="lead">Trusted shops and services recommended by the people who actually use them. No ads, no paid spots — just names your neighbours vouch for.</p>
+        <div class="hero-actions"><button class="btn btn-primary" data-open-modal="recommend">Recommend someone</button></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Browse by need</p>
+          <h2>Good people, nearby.</h2>
+          <p>Every listing here was added by a neighbour. The only way in is a genuine recommendation.</p>
+        </div>
+
+        <div class="filters" data-filter-bar aria-label="Filter directory by category">
+          <button class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-chip" data-filter="food" aria-pressed="false">Food</button>
+          <button class="filter-chip" data-filter="repairs" aria-pressed="false">Repairs</button>
+          <button class="filter-chip" data-filter="health" aria-pressed="false">Health</button>
+          <button class="filter-chip" data-filter="tuition" aria-pressed="false">Tuition</button>
+          <button class="filter-chip" data-filter="home" aria-pressed="false">Home help</button>
+          <button class="filter-chip" data-filter="pets" aria-pressed="false">Pets</button>
+        </div>
+
+        <div class="dir-grid" aria-live="polite">
+          <article class="dir-card reveal" data-category="food" style="--delay:0ms">
+            <div class="dir-top"><div><h3>Sharda Tai’s Tiffin</h3><p class="dir-what">Home-cooked tiffins, lunch &amp; dinner</p></div><span class="lane-tag">Lane 4</span></div>
+            <ul class="dir-endorse">
+              <li>“Simple, hot, always on time. The Sunday puri bhaji is a lane event.” — Dev</li>
+              <li>“Fed my parents for a whole month when I was travelling.” — Meera</li>
+            </ul>
+            <span class="known"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> Known to 18 neighbours</span>
+          </article>
+          <article class="dir-card reveal" data-category="repairs" style="--delay:60ms">
+            <div class="dir-top"><div><h3>Kulkarni Electric Works</h3><p class="dir-what">Electrical repairs, fan &amp; wiring fixes</p></div><span class="lane-tag">Lane 1</span></div>
+            <ul class="dir-endorse">
+              <li>“Came the same day, fixed a tricky fan wiring in 20 minutes.” — Priya</li>
+              <li>“Fair price and explains what went wrong. Rare.” — Imran</li>
+            </ul>
+            <span class="known"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> Known to 14 neighbours</span>
+          </article>
+          <article class="dir-card reveal" data-category="health" style="--delay:120ms">
+            <div class="dir-top"><div><h3>Dr. Anjali Deshpande</h3><p class="dir-what">Family physician, evening clinic</p></div><span class="lane-tag">Lane 2</span></div>
+            <ul class="dir-endorse">
+              <li>“Listens properly and doesn’t rush you out the door.” — Sunita</li>
+              <li>“Has seen three generations of our family.” — Mr. Patil</li>
+            </ul>
+            <span class="known"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> Known to 22 neighbours</span>
+          </article>
+          <article class="dir-card reveal" data-category="tuition" style="--delay:180ms">
+            <div class="dir-top"><div><h3>Leena’s Maths Corner</h3><p class="dir-what">Maths tuition, Class 8–10</p></div><span class="lane-tag">Lane 3</span></div>
+            <ul class="dir-endorse">
+              <li>“My son actually looks forward to maths now. Miracle worker.” — Farhan</li>
+              <li>“Patient and clear. Also helped him before boards.” — Rohan</li>
+            </ul>
+            <span class="known"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> Known to 9 neighbours</span>
+          </article>
+          <article class="dir-card reveal" data-category="home" style="--delay:0ms">
+            <div class="dir-top"><div><h3>Sable Plumbing &amp; Fittings</h3><p class="dir-what">Plumbing, leaks, bathroom fittings</p></div><span class="lane-tag">Lane 6</span></div>
+            <ul class="dir-endorse">
+              <li>“Fixed a leaking pipe at 8pm on a Sunday. Legend.” — Nikhil</li>
+              <li>“Honest about what needed replacing and what didn’t.” — Asha</li>
+            </ul>
+            <span class="known"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> Known to 16 neighbours</span>
+          </article>
+          <article class="dir-card reveal" data-category="pets" style="--delay:60ms">
+            <div class="dir-top"><div><h3>Dr. Mane’s Pet Clinic</h3><p class="dir-what">Vet clinic, vaccinations &amp; grooming</p></div><span class="lane-tag">Lane 5</span></div>
+            <ul class="dir-endorse">
+              <li>“Took care of Mochi like he was his own. Calm and gentle.” — Asha</li>
+              <li>“Answers panicked WhatsApp messages without judgement.” — Leena</li>
+            </ul>
+            <span class="known"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> Known to 11 neighbours</span>
+          </article>
+        </div>
+
+        <p class="note-empty" role="status">No listings in this category yet. Know someone good? Recommend them.</p>
+        <div class="editorial-note reveal">
+          <strong>Nobody pays to be here.</strong> Listings are added by neighbours and kept honest by neighbours. If a recommendation no longer feels right, tell a lane captain.
+        </div>
+      </div>
+    </section>
+
+    <section class="section paper-warm">
+      <div class="container">
+        <div class="grid-2" style="align-items:start;">
+          <div class="section-head">
+            <p class="eyebrow">Add a trusted name</p>
+            <h2>Know someone the lane should know?</h2>
+            <p>A good electrician, a kind doctor, a tiffin that tastes like home — the best recommendations come from people who’ve actually called them.</p>
+          </div>
+          <div class="form-card reveal">
+            <p class="eyebrow">Demo form</p>
+            <h2>Recommend someone</h2>
+            <p class="form-intro">Share a name your neighbours can trust. This is a demo — nothing is sent or stored.</p>
+            <form data-demo-form>
+              <div class="form-grid">
+                <div class="field"><label for="r-name">Their name / business</label><input id="r-name" type="text" placeholder="e.g. Kulkarni Electric" required></div>
+                <div class="field"><label for="r-cat">Category</label><select id="r-cat"><option>Food</option><option>Repairs</option><option>Health</option><option>Tuition</option><option>Home help</option><option>Pets</option></select></div>
+                <div class="field full"><label for="r-why">Why do you recommend them?</label><textarea id="r-why" placeholder="A line or two from your own experience." required></textarea></div>
+              </div>
+              <div class="form-actions"><button type="submit" class="btn btn-primary">Add recommendation (demo)</button><span class="form-note">Demo only. No data collected.</span></div>
+            </form>
+            <div class="form-success" role="status" aria-live="polite"><strong>Recommendation noted (in spirit)!</strong> This is a demo, so it wasn’t saved — but that’s exactly how a good lane directory grows.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="wordmark">M<span class="o">O</span>HALLA</div>
+          <p class="tagline">The noticeboard, lending shelf and helping hand for six lanes in Kothrud, Pune.</p>
+          <p class="footer-meta">Kothrud, Pune<br>Made by neighbours, for neighbours.<br>Since 2019</p>
+        </div>
+        <div class="footer-col"><h3>The board</h3><ul><li><a href="noticeboard.html">Noticeboard</a></li><li><a href="events.html">Events</a></li><li><a href="help.html">Help Exchange</a></li><li><a href="directory.html">Local Directory</a></li></ul></div>
+        <div class="footer-col"><h3>The collective</h3><ul><li><a href="about.html">About Mohalla</a></li><li><a href="about.html#captains">Lane captains</a></li><li><a href="about.html#governance">Governance</a></li><li><a href="about.html#faq">FAQ</a></li></ul></div>
+        <div class="footer-col"><h3>Say hello</h3><ul><li><a href="join.html">Join your lane</a></li><li><a href="join.html#volunteer">Volunteer</a></li><li><a href="mailto:hello@mohalla.collective">hello@mohalla.collective</a></li><li><a href="join.html#chai">Sunday chai meetup</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Mohalla Collective. A design demo — fictional community, no real data collected. <a href="about.html#demo">About this demo</a>.</p>
+        <p>Made with care for the lane.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="modal" id="demo-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+      <p class="eyebrow">Demo form</p>
+      <h2 id="modal-title">Post a note</h2>
+      <p class="form-intro" id="modal-intro">Share a note with the lane. This is a demo — nothing is sent or stored.</p>
+      <form data-demo-form>
+        <input type="hidden" name="kind" value="note">
+        <div class="form-grid">
+          <div class="field"><label for="m-name">Your name</label><input id="m-name" name="name" type="text" autocomplete="name" placeholder="Asha" required></div>
+          <div class="field"><label for="m-lane">Lane</label><select id="m-lane" name="lane"><option>Lane 1</option><option>Lane 2</option><option>Lane 3</option><option>Lane 4</option><option>Lane 5</option><option>Lane 6</option></select></div>
+          <div class="field full"><label for="m-msg">Your note</label><textarea id="m-msg" name="message" placeholder="What would you like to share?" required></textarea></div>
+        </div>
+        <div class="form-actions"><button type="submit" class="btn btn-primary">Pin it to the board (demo)</button><span class="form-note">No data is collected. This is a design demo.</span></div>
+      </form>
+      <div class="form-success" role="status" aria-live="polite"><strong>Pinned (in spirit)!</strong> This is a demo, so your note wasn’t saved — but on a real Mohalla board, your neighbours would see it now.</div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

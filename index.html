@@ -3,54 +3,296 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Temp 6 — Placeholder</title>
-  <meta name="theme-color" content="#FBF6EF">
-  <style>
-    :root{--paper:#FBF6EF;--ink:#2C2420;--muted:#7A6A5E;--terracotta:#D96C4F;--marigold:#E9A23B}
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;display:grid;place-items:center;padding:24px;
-      background:
-        radial-gradient(60vw 60vw at 85% -10%, rgba(233,162,59,.18), transparent 70%),
-        radial-gradient(50vw 50vw at 0% 110%, rgba(217,108,79,.14), transparent 70%),
-        var(--paper);
-      color:var(--ink);
-      font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-    }
-    .card{
-      width:min(560px,100%);text-align:center;padding:56px 36px;
-      background:rgba(255,255,255,.72);backdrop-filter:blur(8px);
-      border:1px solid rgba(44,36,32,.08);border-radius:28px;
-      box-shadow:0 30px 60px -30px rgba(44,36,32,.35);
-    }
-    .badge{
-      display:inline-block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;
-      font-weight:700;color:var(--terracotta);margin-bottom:20px;
-    }
-    h1{
-      font-family:Georgia,"Times New Roman",serif;font-weight:400;
-      font-size:clamp(40px,9vw,68px);line-height:1;margin:0 0 18px;
-    }
-    h1 em{font-style:italic;color:var(--terracotta)}
-    p{color:var(--muted);font-size:16px;line-height:1.7;margin:0 auto 28px;max-width:40ch}
-    a{
-      display:inline-block;text-decoration:none;font-weight:700;font-size:15px;
-      color:#fff;background:linear-gradient(135deg,var(--terracotta),var(--marigold));
-      padding:14px 26px;border-radius:999px;
-      box-shadow:0 12px 24px -10px rgba(217,108,79,.7);
-      transition:transform .2s ease, box-shadow .2s ease;
-    }
-    a:hover{transform:translateY(-2px);box-shadow:0 18px 30px -12px rgba(217,108,79,.8)}
-    .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--marigold);margin:0 3px}
-  </style>
+  <title>Mohalla — Your street already has everything</title>
+  <meta name="description" content="Mohalla is the noticeboard, lending shelf and helping hand for six lanes in Kothrud, Pune. A hyperlocal neighbourhood platform run by residents.">
+  <meta name="theme-color" content="#F6F1E7">
+  <meta property="og:title" content="Mohalla — Your street already has everything">
+  <meta property="og:description" content="The noticeboard, lending shelf and helping hand for six lanes in Kothrud, Pune.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&h=630&q=80">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Mohalla Collective",
+    "description": "A hyperlocal neighbourhood platform for six lanes in Kothrud, Pune.",
+    "url": "https://mohalla.collective",
+    "address": { "@type": "PostalAddress", "addressLocality": "Kothrud", "addressRegion": "Pune", "addressCountry": "IN" },
+    "foundingDate": "2019",
+    "areaServed": "Six lanes in Kothrud, Pune"
+  }
+  </script>
 </head>
 <body>
-  <main class="card">
-    <span class="badge">Temporary slot <span class="dot"></span> temp6</span>
-    <h1>Temp <em>6</em></h1>
-    <p>This repository is a temporary placeholder. The page is live and ready to be replaced with a real project.</p>
-    <a href="https://choudhary98akash.github.io/temp4/">See the main demo &rarr;</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html" aria-label="Mohalla home">
+        <span class="wordmark">M<span class="o">O</span>HALLA</span>
+        <span class="brand-tag">Kothrud, Pune · since 2019</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="noticeboard.html">Noticeboard</a>
+        <a href="events.html">Events</a>
+        <a href="help.html">Help Exchange</a>
+        <a href="directory.html">Directory</a>
+        <a href="about.html">About</a>
+        <a href="join.html" class="nav-join">Join your lane</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">A neighbourhood collective · Kothrud, Pune</p>
+          <h1>Your street already has <span class="italic">everything.</span> Start with hello.</h1>
+          <p class="lead">Mohalla is the noticeboard, lending shelf and helping hand for six lanes in Kothrud, Pune. Borrow a drill, find a walking buddy, or just know who lives next door.</p>
+          <div class="btn-row hero-actions">
+            <a class="btn btn-primary" href="join.html">Join your lane</a>
+            <a class="btn btn-outline" href="noticeboard.html">See what’s on</a>
+          </div>
+          <div class="hero-meta">
+            <span>Free to join</span>
+            <span>No ads, no paid listings</span>
+            <span>Run by neighbours since 2019</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo-frame reveal">
+            <span class="tape tape-tl" aria-hidden="true"></span>
+            <span class="tape tape-tr" aria-hidden="true"></span>
+            <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&h=1500&q=80" alt="A quiet residential lane in India with trees, parked scooters and warm evening light" width="1200" height="1500" fetchpriority="high" decoding="async">
+            <p class="photo-caption">An evening in Kothrud — the kind of lane where everyone knows the dog’s name.</p>
+          </div>
+          <div class="hero-stamp" aria-hidden="true"><span>All are</span>welcome here</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker-wrap" aria-label="Latest notes from the lane">
+      <div class="ticker-label-row">
+        <span class="ticker-badge">From the board</span>
+        <span class="small muted">Latest notes from around the lane</span>
+      </div>
+      <div class="ticker" tabindex="0" aria-label="Scrolling notices, hover or focus to pause">
+        <div class="ticker-track">
+          <div class="tick"><span class="lane-tag">Lane 5</span> <strong>Found:</strong> Mochi the beagle, near Gate 2</div>
+          <div class="tick"><span class="lane-tag">Lane 4</span> <strong>Civic:</strong> Water cut 10am–2pm, tanker arranged</div>
+          <div class="tick"><span class="lane-tag">Lane 2</span> <strong>Lend:</strong> Borrowed a drill, returned with samosas</div>
+          <div class="tick"><span class="lane-tag">Lane 1</span> <strong>This Sunday:</strong> Street cleanup at 7:30am</div>
+          <div class="tick"><span class="lane-tag">Lane 3</span> <strong>Offer:</strong> Can teach Class 10 maths, weekends</div>
+          <div class="tick"><span class="lane-tag">Lane 6</span> <strong>Just because:</strong> Extra guavas on the gate — take some</div>
+          <div class="tick" aria-hidden="true"><span class="lane-tag">Lane 5</span> <strong>Found:</strong> Mochi the beagle, near Gate 2</div>
+          <div class="tick" aria-hidden="true"><span class="lane-tag">Lane 4</span> <strong>Civic:</strong> Water cut 10am–2pm, tanker arranged</div>
+          <div class="tick" aria-hidden="true"><span class="lane-tag">Lane 2</span> <strong>Lend:</strong> Borrowed a drill, returned with samosas</div>
+          <div class="tick" aria-hidden="true"><span class="lane-tag">Lane 1</span> <strong>This Sunday:</strong> Street cleanup at 7:30am</div>
+          <div class="tick" aria-hidden="true"><span class="lane-tag">Lane 3</span> <strong>Offer:</strong> Can teach Class 10 maths, weekends</div>
+          <div class="tick" aria-hidden="true"><span class="lane-tag">Lane 6</span> <strong>Just because:</strong> Extra guavas on the gate — take some</div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">This week on the lane</p>
+          <h2>Small plans, low pressure, good company.</h2>
+          <p>Nothing fancy. Just neighbours showing up for each other — a walk, a game, a bit of gardening.</p>
+        </div>
+        <div class="grid-3">
+          <article class="event-card reveal" style="--delay:0ms">
+            <div class="event-date"><span class="day">Sun</span><span class="num">14</span><span class="mon">Dec</span></div>
+            <div class="event-body">
+              <span class="stamp stamp-gold event-tag">All lanes</span>
+              <h3>Sunday lane cleanup</h3>
+              <p>Gloves, bags and chai provided. Bring a friend and 45 minutes.</p>
+              <div class="event-meta"><span><span class="icon" aria-hidden="true">&#9679;</span> 7:30 am</span><span><span class="icon" aria-hidden="true">&#9679;</span> Lane 1 gate</span></div>
+            </div>
+          </article>
+          <article class="event-card reveal" style="--delay:80ms">
+            <div class="event-date"><span class="day">Tue</span><span class="num">16</span><span class="mon">Dec</span></div>
+            <div class="event-body">
+              <span class="stamp stamp-blue event-tag">Lane 2</span>
+              <h3>Chess under the peepal</h3>
+              <p>Boards on the bench. Beginners welcome, advice optional.</p>
+              <div class="event-meta"><span><span class="icon" aria-hidden="true">&#9679;</span> 6:00 pm</span><span><span class="icon" aria-hidden="true">&#9679;</span> Peepal tree corner</span></div>
+            </div>
+          </article>
+          <article class="event-card reveal" style="--delay:160ms">
+            <div class="event-date"><span class="day">Sat</span><span class="num">20</span><span class="mon">Dec</span></div>
+            <div class="event-body">
+              <span class="stamp stamp-green event-tag">Terrace</span>
+              <h3>Terrace gardening swap</h3>
+              <p>Bring a cutting, take a cutting. Soil tips and seed stories.</p>
+              <div class="event-meta"><span><span class="icon" aria-hidden="true">&#9679;</span> 5:00 pm</span><span><span class="icon" aria-hidden="true">&#9679;</span> Lane 4 terrace</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="mt-32"><a class="text-link" href="events.html">See all events &rarr;</a></p>
+      </div>
+    </section>
+
+    <hr class="lane-divider">
+
+    <section class="section paper-warm">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How a mohalla works</p>
+          <h2>Three small habits that make a street feel like home.</h2>
+        </div>
+        <div class="grid-3">
+          <div class="pillar reveal" style="--delay:0ms">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10.2a4 4 0 0 1 7-2.3 4 4 0 0 1 7 2.3c0 5.7-7 10.2-7 10.2Z"/><path d="M9 10h6M12 7v6"/></svg>
+            </div>
+            <h3>Ask for what you need</h3>
+            <p>A ladder, a recommendation, a missing package. Someone on your lane probably has the answer.</p>
+            <a class="text-link" href="help.html">Post a need &rarr;</a>
+          </div>
+          <div class="pillar reveal" style="--delay:80ms">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 11l4 4 8-8"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3>Offer what you have</h3>
+            <p>A drill to lend, an hour to teach, extra curry leaves. Small offers travel far on a friendly street.</p>
+            <a class="text-link" href="help.html">Offer a hand &rarr;</a>
+          </div>
+          <div class="pillar reveal" style="--delay:160ms">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 9l1-4h16l1 4"/><path d="M3 9v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9"/><path d="M9 21v-6h6v6"/></svg>
+            </div>
+            <h3>Know who’s nearby</h3>
+            <p>A neighbour’s little black book of trusted shops and services — endorsed by people you actually know.</p>
+            <a class="text-link" href="directory.html">Browse the directory &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="Mohalla in numbers">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat"><span class="stat-num" data-count="1200">1,200</span><span class="stat-label">Households</span></div>
+          <div class="stat"><span class="stat-num" data-count="40">40</span><span class="stat-label">Active volunteers</span></div>
+          <div class="stat"><span class="stat-num" data-count="260">260</span><span class="stat-label">Notes shared</span></div>
+          <div class="stat"><span class="stat-num" data-count="6">6</span><span class="stat-label">Lanes</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="quote-block reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p class="quote-text">I’ve lived here 11 years. This is the first time I <em>knew my neighbours’ names.</em></p>
+          <p class="quote-by"><strong>Meera</strong>, Lane 1 resident</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <p class="eyebrow">Your lane is waiting</p>
+          <h2>Your lane is one hello away.</h2>
+          <p>Join the noticeboard, lend what you can, and find the people who already live right around you. It’s free, friendly, and run by the street.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-marigold" href="join.html">Join your lane</a>
+          <a class="btn btn-outline-light" href="about.html">Read our story</a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="wordmark">M<span class="o">O</span>HALLA</div>
+          <p class="tagline">The noticeboard, lending shelf and helping hand for six lanes in Kothrud, Pune.</p>
+          <p class="footer-meta">Kothrud, Pune<br>Made by neighbours, for neighbours.<br>Since 2019</p>
+        </div>
+        <div class="footer-col">
+          <h3>The board</h3>
+          <ul>
+            <li><a href="noticeboard.html">Noticeboard</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="help.html">Help Exchange</a></li>
+            <li><a href="directory.html">Local Directory</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>The collective</h3>
+          <ul>
+            <li><a href="about.html">About Mohalla</a></li>
+            <li><a href="about.html#captains">Lane captains</a></li>
+            <li><a href="about.html#governance">Governance</a></li>
+            <li><a href="about.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Say hello</h3>
+          <ul>
+            <li><a href="join.html">Join your lane</a></li>
+            <li><a href="join.html#volunteer">Volunteer</a></li>
+            <li><a href="mailto:hello@mohalla.collective">hello@mohalla.collective</a></li>
+            <li><a href="join.html#chai">Sunday chai meetup</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Mohalla Collective. A design demo — fictional community, no real data collected. <a href="about.html#demo">About this demo</a>.</p>
+        <p>Made with care for the lane.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="demo-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+      <p class="eyebrow">Demo form</p>
+      <h2 id="modal-title">Post a note</h2>
+      <p class="form-intro" id="modal-intro">Share a note with the lane. This is a demo — nothing is sent or stored.</p>
+      <form data-demo-form>
+        <input type="hidden" name="kind" value="note">
+        <div class="form-grid">
+          <div class="field">
+            <label for="m-name">Your name</label>
+            <input id="m-name" name="name" type="text" autocomplete="name" placeholder="Asha" required>
+          </div>
+          <div class="field">
+            <label for="m-lane">Lane</label>
+            <select id="m-lane" name="lane">
+              <option>Lane 1</option><option>Lane 2</option><option>Lane 3</option>
+              <option>Lane 4</option><option>Lane 5</option><option>Lane 6</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="m-msg">Your note</label>
+            <textarea id="m-msg" name="message" placeholder="What would you like to share?" required></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Pin it to the board (demo)</button>
+          <span class="form-note">No data is collected. This is a design demo.</span>
+        </div>
+      </form>
+      <div class="form-success" role="status" aria-live="polite">
+        <strong>Pinned (in spirit)!</strong> This is a demo, so your note wasn’t saved — but on a real Mohalla board, your neighbours would see it now.
+      </div>
+    </div>
+  </div>
+  <script src="main.js"></script>
 </body>
 </html>
